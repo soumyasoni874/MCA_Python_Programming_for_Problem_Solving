@@ -1,0 +1,19 @@
+# Predefined list
+numbers = [10, 20, 30, 40, 50]
+
+try:
+    # Ask user for index
+    index = int(input("Enter an index: "))
+    
+    # Print element at the given index
+    print("Element at index", index, "is:", numbers[index])
+
+except IndexError as e:
+    print("IndexError occurred:", e)
+
+except TypeError as e:
+    print("TypeError occurred:", e)
+
+except Exception as e:
+    # Handles any other unexpected exceptions
+    print("Exception occurred:", e)
